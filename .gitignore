@@ -1,0 +1,56 @@
+# === Dataset & Dati pesanti ===
+data/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# === Modelli, Pesi & Feature Cache ===
+checkpoints/
+weights/
+models_saved/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.h5
+
+# === Output esperimenti pesanti (opzionale: tieni solo i plot chiave se vuoi) ===
+outputs/runs/
+logs/
+wandb/
+mlruns/
+
+# === Ambienti Python & Cache ===
+venv/
+.venv/
+env/
+.conda/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# === Jupyter / Kaggle ===
+.ipynb_checkpoints/
+kaggle_working/
+
+# === IDE & OS ===
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Secrets / Env ===
+.env
+kaggle.json
